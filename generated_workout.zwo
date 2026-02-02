@@ -1,0 +1,73 @@
+```xml
+<workout_file>
+  <author>AI Coach</author>
+  <name>Ride - Sweet Spot Castle - 6/10</name>
+  <description>
+    This workout is designed for your Base Phase, focusing on building a strong aerobic foundation for your Ironman 70.3. 
+    We will use a "castle" structure with varied Sweet Spot (SST) intervals to build muscular endurance and fatigue resistance without the high stress of Threshold work. 
+    This is a highly efficient session for improving your sustainable power. 
+    Your TSB of -12 indicates you're in a productive training zone, so this intensity is appropriate.
+  </description>
+  <sportType>bike</sportType>
+  <tags>
+    <tag name="SWEET SPOT"></tag>
+    <tag name="PYRAMID"></tag>
+    <tag name="BASE"></tag>
+  </tags>
+  <workout>
+    <Warmup Duration="300" PowerLow="0.40" PowerHigh="0.65" Cadence="85">
+      <TextEvent timeoffset="10" message="Let's get started. Easy spinning for the first 5 minutes."/>
+      <TextEvent timeoffset="120" message="Focus on relaxing your upper body. All the work comes from the legs."/>
+    </Warmup>
+    <SteadyState Duration="180" Power="0.75" Cadence="95">
+      <TextEvent timeoffset="10" message="Increase cadence to 95rpm. Let's wake up the nervous system."/>
+      <TextEvent timeoffset="90" message="This is about spinning smoothly, not pushing hard."/>
+    </SteadyState>
+    <SteadyState Duration="120" Power="0.55" Cadence="85">
+      <TextEvent timeoffset="10" message="Nice. Back to an easy spin. First interval is coming up."/>
+      <TextEvent timeoffset="60" message="Take a sip of water. Get mentally ready for the main set."/>
+    </SteadyState>
+    <SteadyState Duration="480" Power="0.90" Cadence="85">
+      <TextEvent timeoffset="10" message="Here we go! First block: 8 minutes in the Sweet Spot."/>
+      <TextEvent timeoffset="120" message="Settle in. Maintain a steady power output. Cadence around 85rpm builds strength."/>
+      <TextEvent timeoffset="360" message="Just over a minute left. Stay strong and controlled."/>
+    </SteadyState>
+    <SteadyState Duration="240" Power="0.50" Cadence="90">
+      <TextEvent timeoffset="10" message="Great work. 4 minutes of active recovery. Keep the legs spinning."/>
+      <TextEvent timeoffset="120" message="The next interval is the longest. Use this time to recover fully."/>
+    </SteadyState>
+    <SteadyState Duration="720" Power="0.90" Cadence="85">
+      <TextEvent timeoffset="10" message="Let's do it. 12 minutes at Sweet Spot. The key session block."/>
+      <TextEvent timeoffset="240" message="Find your rhythm. This is where the real adaptation happens for 70.3 racing."/>
+      <TextEvent timeoffset="480" message="Over halfway! Body quiet, legs doing the work. Focus on your breathing."/>
+      <TextEvent timeoffset="660" message="One minute to go! You've got this. Stay focused to the end."/>
+    </SteadyState>
+    <SteadyState Duration="240" Power="0.50" Cadence="90">
+      <TextEvent timeoffset="10" message="Excellent! The hardest part is done. Spin easy for 4 minutes."/>
+      <TextEvent timeoffset="90" message="Hydrate and prepare for the final, shorter interval."/>
+    </SteadyState>
+    <SteadyState Duration="480" Power="0.90" Cadence="85">
+      <TextEvent timeoffset="10" message="Last interval! 8 minutes. You know the feeling now, just execute."/>
+      <TextEvent timeoffset="180" message="This is where we build mental toughness. Hold that power steady."/>
+      <TextEvent timeoffset="420" message="Final minute of work for the day. Make it a good one!"/>
+    </SteadyState>
+    <Cooldown Duration="840" PowerLow="0.55" PowerHigh="0.25" Cadence="85">
+      <TextEvent timeoffset="10" message="Workout complete! Fantastic job. Time to cool down."/>
+      <TextEvent timeoffset="300" message="Let the heart rate come down gradually. Spin out any tension in the legs."/>
+      <TextEvent timeoffset="600" message="Remember to rehydrate and refuel. This session builds a big engine."/>
+    </Cooldown>
+  </workout>
+</workout_file>
+```
+
+---
+
+### **Evaluation of Workout Suitability**
+
+- **Logic Score:** 10/10
+- **Reasoning:**
+    1.  **Correct Phase Focus:** The workout is centered around Sweet Spot (SST) intervals (Coggan Z3/4 cusp), which is explicitly stated as a key focus for the athlete's **Base Phase**. According to Friel and Coggan, this is a highly effective, time-crunched method for building the muscular endurance and aerobic base required for long-course triathlon, directly serving the IM 70.3 goal.
+    2.  **Appropriate Intensity for TSB:** The athlete's TSB is -12.17. This is within the optimal "productive" training zone (-10 to -30), indicating the athlete is absorbing training load but is not excessively fatigued. A challenging but sub-threshold workout like this is the perfect stimulus. There is no need to reduce intensity as TSB is not below the -20 threshold.
+    3.  **Engaging Structure:** The request was for an engaging, non-steady-state workout. The 8-12-8 minute "castle" structure provides variety and breaks the main set into manageable chunks, which is more mentally stimulating than a single 30-minute block.
+    4.  **Appropriate Volume for CTL:** With a CTL of 25, the athlete is in the early stages of building fitness. A 60-minute session with 28 minutes of total time at intensity (~55 TSS) is a significant but appropriate dose of training that will help build CTL progressively without overwhelming the athlete.
+    5.  **Discipline Choice:** The athlete requires two bike sessions per week. Following a recent unstructured outdoor ride, this structured indoor session is a logical and complementary addition to the training week. It provides targeted physiological stimulus that is harder to achieve outdoors.
